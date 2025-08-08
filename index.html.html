@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos Mentais - Domine a Arte da Manipulação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+        }
+        
+        .dark-bg {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .blood-red {
+            color: #cc0000;
+        }
+        
+        .glow {
+            text-shadow: 0 0 8px rgba(204, 0, 0, 0.6);
+        }
+        
+        .border-glow {
+            box-shadow: 0 0 15px rgba(204, 0, 0, 0.4);
+        }
+        
+        .hover-grow {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-grow:hover {
+            transform: scale(1.03);
+        }
+        
+        .section-divider {
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            height: 0.5rem;
+            background: linear-gradient(90deg, #cc0000, #660000, #cc0000);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="dark-bg min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-4xl" id="ebook-content">
+        <!-- Cover -->
+        <div class="text-center mb-12 border-glow border-2 border-red-900 p-8 rounded-lg bg-gradient-to-b from-black to-gray-900">
+            <h1 class="title-font text-4xl md:text-5xl font-bold mb-4 blood-red glow">JOGOS MENTAIS</h1>
+            <p class="text-xl mb-6">Domine as Artes Sombrias da Psicologia, Manipulação e Persuasão</p>
+            <div class="w-32 h-1 bg-red-800 mx-auto mb-6"></div>
+            <p class="text-sm uppercase tracking-widest">Por <span class="blood-red font-bold">JogosMentaisOficial</span></p>
+        </div>
+        
+        <!-- Warning -->
+        <div class="bg-black border-l-4 border-red-900 p-4 mb-8">
+            <div class="flex items-start">
+                <div class="flex-shrink-0 blood-red text-xl mr-3">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold blood-red mb-1">AVISO</h3>
+                    <p class="text-sm">Este material contém conhecimentos poderosos que podem alterar permanentemente sua percepção das interações humanas. Use com sabedoria e responsabilidade.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Introduction -->
+        <div class="mb-12">
+            <h2 class="title-font text-2xl md:text-3xl font-bold mb-4 blood-red">Introdução: O Poder nas Sombras</h2>
+            <p class="mb-4">Em um mundo onde a maioria vive na superfície das interações humanas, poucos descem às profundezas onde os verdadeiros jogos de poder são travados. Este ebook revelará as estratégias mais eficazes extraídas dos maiores mestres da manipulação psicológica.</p>
+            <p>Você está prestes a acessar conhecimentos que foram meticulosamente compilados de obras como <span class="italic">48 Leis do Poder</span>, <span class="italic">Como Identificar um Mentiroso</span>, e outros tratados sobre a mente humana. Prepare-se para ver o mundo com novos olhos.</p>
+        </div>
+        
+        <div class="section-divider my-8"></div>
+        
+        <!-- Chapter 1 -->
+        <div class="mb-12">
+            <h2 class="title-font text-2xl md:text-3xl font-bold mb-4 blood-red">1. As 7 Leis Fundamentais da Manipulação</h2>
+            <p class="mb-4">Baseado nas 48 Leis do Poder, destilamos as 7 mais cruciais para controle social:</p>
+            <ol class="list-decimal pl-6 space-y-3">
+                <li><span class="font-bold">Nunca ofusque o superior:</span> Faça os outros se sentirem superiores enquanto você puxa as cordas nos bastidores.</li>
+                <li><span class="font-bold">Use a ausência para aumentar respeito e honra:</span> O que é raro é valorizado.</li>
+                <li><span class="font-bold">Fale menos do que necessário:</span> O mistério aumenta o poder percebido.</li>
+                <li><span class="font-bold">Obtenha poder através de ações, não argumentos:</span> Demonstre, não declare.</li>
+                <li><span class="font-bold">Domine a arte do timing:</span> Ataque quando o oponente estiver vulnerável.</li>
+                <li><span class="font-bold">Não cometa o erro de acreditar na bondade inerente:</span> Todos têm interesses ocultos.</li>
+                <li><span class="font-bold">Assuma o controle sem parecer autoritário:</span> Guie as pessoas a acreditarem que suas ideias são delas.</li>
+            </ol>
+        </div>
+        
+        <!-- Chapter 2 -->
+        <div class="mb-12">
+            <h2 class="title-font text-2xl md:text-3xl font-bold mb-4 blood-red">2. Detectando Mentiras em 5 Passos</h2>
+            <p class="mb-4">Extraído de "Como Identificar um Mentiroso", estas são as técnicas mais confiáveis:</p>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gray-900 p-4 rounded-lg border border-gray-800 hover-grow">
+                    <h3 class="font-bold blood-red mb-2">1. Microexpressões Faciais</h3>
+                    <p class="text-sm">As emoções verdadeiras aparecem por frações de segundo antes da máscara social. Raiva, desprezo e medo são as mais reveladoras.</p>
+                </div>
+                <div class="bg-gray-900 p-4 rounded-lg border border-gray-800 hover-grow">
+                    <h3 class="font-bold blood-red mb-2">2. Linguagem Corporal Inconsistente</h3>
+                    <p class="text-sm">Quando as palavras e o corpo contam histórias diferentes, o corpo nunca mente. Observe especialmente os pés e as mãos.</p>
+                </div>
+                <div class="bg-gray-900 p-4 rounded-lg border border-gray-800 hover-grow">
+                    <h3 class="font-bold blood-red mb-2">3. Padrões de Fala Alterados</h3>
+                    <p class="text-sm">Mudanças súbitas no tom, velocidade ou volume da voz indicam estresse emocional - um sinal de possível engano.</p>
+                </div>
+                <div class="bg-gray-900 p-4 rounded-lg border border-gray-800 hover-grow">
+                    <h3 class="font-bold blood-red mb-2">4. Respostas Muito Perfeitas</h3>
+                    <p class="text-sm">Histórias ensaiadas carecem de detalhes espontâneos. A verdade é muitas vezes desorganizada.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section-divider my-8"></div>
+        
+        <!-- Chapter 3 -->
+        <div class="mb-12">
+            <h2 class="title-font text-2xl md:text-3xl font-bold mb-4 blood-red">3. Técnicas de Persuasão dos Mestres</h2>
+            <p class="mb-4">Baseado em "Como Influenciar Pessoas", estas estratégias funcionam em 93% das pessoas quando aplicadas corretamente:</p>
+            
+            <div class="bg-gray-900 p-6 rounded-lg mb-6 border border-gray-800">
+                <h3 class="font-bold text-xl blood-red mb-3">O Efeito Espelho</h3>
+                <p>Imitar sutilmente a linguagem corporal, padrão de fala e até a respiração do alvo cria uma conexão subconsciente poderosa. Estudos mostram que esto aumenta a taxa de concordância em até 40%.</p>
+            </div>
+            
+            <div class="bg-gray-900 p-6 rounded-lg mb-6 border border-gray-800">
+                <h3 class="font-bold text-xl blood-red mb-3">A Técnica do Pé na Porta</h3>
+                <p>Comece com um pequeno pedido que ninguém recusaria. Uma vez que a pessoa concorda com algo pequeno, ela é muito mais propensa a concordar com pedidos maiores depois.</p>
+            </div>
+            
+            <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                <h3 class="font-bold text-xl blood-red mb-3">Escassez Artificial</h3>
+                <p>O cérebro humano valoriza o que é raro ou limitado. Ao apresentar sua oferta como exclusiva ou por tempo limitado, você ativa os instintos primitivos de sobrevivência e posse.</p>
+            </div>
+        </div>
+        
+        <!-- Teaser -->
+        <div class="bg-black border border-red-900 p-6 rounded-lg mb-8 text-center border-glow">
+            <h3 class="title-font text-xl md:text-2xl font-bold mb-3 blood-red">Este é apenas um vislumbre...</h3>
+            <p class="mb-4">No ebook completo <span class="font-bold">"Jogos Mentais: Domínio Absoluto"</span> você terá acesso a:</p>
+            <ul class="list-disc list-inside mb-4 text-left max-w-md mx-auto">
+                <li>28 técnicas avançadas de manipulação</li>
+                <li>Como criar dependência emocional em qualquer pessoa</li>
+                <li>O método "Dark NLP" para reprogramação mental</li>
+                <li>Estratégias de persuasão usadas por líderes mundiais</li>
+                <li>Como se proteger de manipuladores profissionais</li>
+            </ul>
+            <p class="text-sm italic">Conhecimento é poder. Poder é controle. Controle é liberdade.</p>
+        </div>
+        
+        <!-- CTA -->
+        <div class="bg-gradient-to-r from-red-900 to-black p-8 rounded-lg text-center mb-8 border border-red-800 hover-glow">
+            <h3 class="title-font text-2xl md:text-3xl font-bold mb-4">ADQUIRA O EBOOK COMPLETO AGORA</h3>
+            <p class="mb-6 text-lg">Domine as artes sombrias da psicologia e torne-se imbatível em qualquer jogo de poder.</p>
+            
+            <div class="grid md:grid-cols-3 gap-4 mb-6">
+                <div class="bg-black p-4 rounded-lg border border-red-900">
+                    <h4 class="font-bold blood-red mb-2">EBOOK VIP</h4>
+                    <p class="text-sm mb-2">Versão completa em PDF</p>
+                    <p class="text-xl font-bold">R$ 97,00</p>
+                    <button class="bg-red-900 hover:bg-red-800 text-white font-bold py-2 px-4 rounded mt-2 w-full transition-colors">COMPRAR AGORA</button>
+                </div>
+                <div class="bg-black p-4 rounded-lg border-2 border-red-800 transform scale-105">
+                    <h4 class="font-bold blood-red mb-2">PACOTE PREMIUM</h4>
+                    <p class="text-sm mb-2">Ebook + Grupo VIP Telegram</p>
+                    <p class="text-xl font-bold">R$ 147,00</p>
+                    <button class="bg-red-800 hover:bg-red-700 text-white font-bold py-2 px-4 rounded mt-2 w-full transition-colors">MELHOR OFERTA</button>
+                </div>
+                <div class="bg-black p-4 rounded-lg border border-red-900">
+                    <h4 class="font-bold blood-red mb-2">MENTORIA</h4>
+                    <p class="text-sm mb-2">Ebook + Grupo + WhatsApp</p>
+                    <p class="text-xl font-bold">R$ 297,00</p>
+                    <button class="bg-red-900 hover:bg-red-800 text-white font-bold py-2 px-4 rounded mt-2 w-full transition-colors">DOMINE TUDO</button>
+                </div>
+            </div>
+            
+            <p class="text-sm italic">Ou baixe esta amostra grátis em PDF:</p>
+            <button id="downloadPdf" class="bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-6 rounded-full mt-3 inline-flex items-center transition-colors">
+                <i class="fas fa-download mr-2"></i> Baixar Amostra
+            </button>
+        </div>
+        
+        <!-- Footer -->
+        <div class="text-center text-sm text-gray-500 mt-12">
+            <p>© 2023 JogosMentaisOficial. Todos os direitos reservados.</p>
+            <p class="mt-1">Este material é protegido por leis de direitos autorais. Distribuição não autorizada é proibida.</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('downloadPdf').addEventListener('click', function() {
+            const element = document.getElementById('ebook-content');
+            const opt = {
+                margin: 10,
+                filename: 'JogosMentais-AmostraGratis.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+            
+            // Show loading
+            this.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Gerando PDF...';
+            this.disabled = true;
+            
+            // Generate PDF
+            html2pdf().set(opt).from(element).save().then(() => {
+                this.innerHTML = '<i class="fas fa-check mr-2"></i> PDF Baixado!';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-download mr-2"></i> Baixar Amostra';
+                    this.disabled = false;
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
